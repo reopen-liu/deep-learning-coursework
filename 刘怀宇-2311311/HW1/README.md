@@ -28,7 +28,7 @@ python load.py --weights run42.pt
 
 `python model.py` 运行注意力对照测试；`python train.py --test --weights run42.pt` 与 `python load.py --weights run42.pt` 等效。
 
-默认权重名为 `sentiment_model.pt`。训练会拒绝覆盖已有权重，重复实验请指定新路径。仓库不分发训练权重。
+默认权重为 `code/sentiment_model.pt`，随仓库提供，可直接运行 `python load.py` 评估（见下方 74.16% 的兼容性验证）。训练会拒绝覆盖已有权重，重复实验请用 `--output` 指定新路径。
 
 ## 从词元到类别
 

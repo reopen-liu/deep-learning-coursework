@@ -51,7 +51,7 @@ flowchart LR
 
 - 每个应用的 `app.py` 定义端口，`task.py` 实现任务。共享的 [FastAPI 服务](shared/server.py) 提供流式响应和错误提示，[前端](shared/web/) 使用原生 HTML、CSS 和 JavaScript。
 - HW2 将最近 25 个会话保存在当前浏览器的本地存储中。HW3 和 HW4 在请求中处理上传文件，应用不建立持久文件库。仅在自己的电脑上运行，上传可信的课程资料。
-- Git 忽略模型、虚拟环境、运行缓存和训练权重。HW1 的分类器独立训练，HW2–HW4 不需要额外的向量模型或 OCR 模型。
+- Git 忽略虚拟环境、运行缓存和新训练产生的权重文件；HW1 的默认权重 `sentiment_model.pt` 随仓库提供。HW1 的分类器独立训练，HW2–HW4 不需要额外的向量模型或 OCR 模型。
 
 ## 测试
 
