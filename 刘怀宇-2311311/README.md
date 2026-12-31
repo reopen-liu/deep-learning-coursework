@@ -1,6 +1,6 @@
 # 深度学习课程作业
 
-从用张量运算实现多头注意力，到让一个本地多模态模型阅读资料、选择工具并引用原文。四份作业都可以单独运行。HW2–HW4 共享 **Qwen3.5-4B**，用同一个 Ollama 服务完成对话、读图、文字识别和工具调用。
+四份作业均可单独运行：HW1 用张量运算实现多头注意力并完成影评分类；HW2–HW4 共享 **Qwen3.5-4B**，通过同一个 Ollama 服务完成对话、读图、文字识别和工具调用。
 
 | 作业 | 可以验证什么 | 入口 |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-安装 [Ollama](https://ollama.com/download)，启动桌面应用或在独立终端运行 `ollama serve`。首次下载 [qwen3.5:4b](https://ollama.com/library/qwen3.5:4b) 约需 3.32 GB，包含图像投影组件。首次安装需联网，完成后应用只访问回环地址，无需 API 密钥。
+安装 [Ollama](https://ollama.com/download)，启动桌面应用或在独立终端运行 `ollama serve`。下载 [qwen3.5:4b](https://ollama.com/library/qwen3.5:4b) 约需 3.32 GB（含图像投影组件）。安装过程需联网，完成后应用仅访问本机回环地址，无需 API 密钥。
 
 ```bash
 ollama pull qwen3.5:4b
@@ -34,9 +34,9 @@ python HW3/app.py
 python HW4/app.py
 ```
 
-macOS 可在对应目录中双击 [HW2/start.command](HW2/start.command)、[HW3/start.command](HW3/start.command) 或 [HW4/start.command](HW4/start.command)。每个窗口只负责一份作业，重复启动会复用已有服务。按 Ctrl+C 停止该窗口启动的应用，其他作业和共用的 Ollama 继续运行。
+macOS 可直接双击 [HW2/start.command](HW2/start.command)、[HW3/start.command](HW3/start.command) 或 [HW4/start.command](HW4/start.command)。每个窗口只负责一份作业，重复启动会复用已有服务；按 Ctrl+C 仅停止该窗口启动的应用，其他作业和共用的 Ollama 继续运行。
 
-启动脚本优先复用已启动的本机 Ollama，否则使用项目内的 `.runtime/ollama` 或系统 PATH 中的 ollama。缺少模型时会尝试下载。三个文件夹都需要保留个人作业目录（刘怀宇-2311311）的 shared 和 .venv。
+启动脚本优先复用已运行的本机 Ollama，否则使用项目内的 `.runtime/ollama` 或系统 PATH 中的 `ollama`，缺少模型时自动下载。运行 HW2–HW4 需保留个人作业目录（刘怀宇-2311311）中的 `shared` 和 `.venv`。
 
 ## 代码结构
 

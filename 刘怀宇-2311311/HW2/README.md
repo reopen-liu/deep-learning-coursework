@@ -1,8 +1,6 @@
 # HW2 · LocalChat 本地对话
 
-macOS 配好环境后可直接双击本目录的 [start.command](start.command)，只启动 HW2。
-
-按[公共环境说明](../README.md#快速运行)准备 Ollama，在个人作业目录（刘怀宇-2311311）运行 `python HW2/app.py`，打开 [LocalChat](http://127.0.0.1:8002)。
+按[公共环境说明](../README.md#快速运行)完成环境配置后，在个人作业目录（刘怀宇-2311311）运行 `python HW2/app.py`（macOS 也可双击本目录的 [start.command](start.command)），打开 [LocalChat](http://127.0.0.1:8002)。
 
 ![本机对话示例](assets/demo.png)
 
