@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' blob:; object-src 'none'; frame-src 'none'; base-uri 'none'"
+    />
+    <title>学习工作台</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/main.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor">
+          <path
+            d="M2 8 16 1l14 7-14 7zm0 4 14 7 14-7v5l-14 7L2 17zm0 9 14 7 14-7v4l-14 7L2 25z"
+          /></svg
+        ><strong id="title"></strong>
+      </div>
+      <button class="new" id="reset">新建对话</button>
+      <section id="library" hidden>
+        <h4 id="materials">学习资料</h4>
+        <input type="file" id="uploader" hidden />
+        <button id="drop">选择或拖入文件</button>
+        <small id="formats"></small>
+        <button id="example">载入示例</button>
+        <div id="files"></div>
+      </section>
+      <section id="recent" hidden>
+        <h4>最近对话</h4>
+        <div id="history"></div>
+      </section>
+      <section id="trace" hidden>
+        <h4>执行记录</h4>
+        <ol id="steps"></ol>
+      </section>
+      <footer>深度学习课程作业</footer>
+    </aside>
+    <main>
+      <header>
+        <button id="menu" aria-label="侧边栏"></button>
+        <span id="hw"></span><b id="label"></b>
+        <button id="status" title="点击重新检测模型"></button>
+      </header>
+      <div id="scroll">
+        <div id="welcome">
+          <div class="intro">
+            <h1></h1>
+            <p id="desc"></p>
+            <div id="ideas"></div>
+          </div>
+          <button id="sample" hidden></button>
+        </div>
+        <div id="messages"></div>
+      </div>
+      <div class="bottom">
+        <div id="notice" role="status"></div>
+        <form>
+          <textarea
+            aria-label="问题"
+            rows="2"
+            maxlength="3000"
+            placeholder="输入问题"
+          ></textarea>
+          <div class="controls">
+            <button
+              type="button"
+              id="attach"
+              aria-label="添加文件"
+              title="添加文件"
+              hidden
+            ></button
+            ><label id="temp"
+              >温度
+              <input
+                type="range"
+                min="0"
+                max="1"
+                step="0.1"
+                value="0.3"
+              /><output>0.3</output></label
+            >
+            <span id="context"></span>
+            <span class="keys"><kbd>Enter</kbd> 发送</span
+            ><button id="send" aria-label="发送" title="发送"></button>
+          </div>
+        </form>
+        <small>回答由本地模型生成，请核对重要信息。</small>
+      </div>
+    </main>
+  </body>
+</html>
