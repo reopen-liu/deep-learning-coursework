@@ -2,6 +2,9 @@
 
 ## 期末大作业
 
+[InkSep 答辩 PPT（提交版）](期末大作业/InkSep-report.pptx)
+
+
 [InkSep · 文档手写去除（项目代码与运行说明）](https://github.com/zzwwayne/handwriting/tree/feature/ensexam-cpu)
 
 项目使用分割模型定位文档中的手写笔迹，再对相应区域进行图像修复。链接指向包含训练代码和实验报告的 `feature/ensexam-cpu` 分支。
