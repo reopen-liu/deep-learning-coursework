@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地对话 · Qwen</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><strong><i></i> 本地对话</strong><small>Qwen2.5 · 1.5B</small><button id="clear">新对话</button></header>
+<section id="log" aria-live="polite">
+<div id="intro">
+<span>01 / 文字问答</span>
+<h1>今天想聊点什么？</h1>
+<p>消息只发送到这台电脑上的 Qwen 模型。刷新页面将清空对话。</p>
+<div class="options">
+<button>用一个比喻解释注意力机制</button>
+<button>写一首描写冬日的五言绝句</button>
+<button>用 Python 实现二分查找</button>
+</div></div>
+</section>
+<form>
+<textarea rows="2" aria-label="消息" placeholder="输入消息，Shift + Enter 换行" maxlength="1500" required></textarea>
+<button class="primary">发送 ↑</button>
+</form>
+<footer role="status">支持连续追问 · 最多保留最近 3 轮上下文</footer>
+</main>
+<script src="chat.js"></script>
+</html>

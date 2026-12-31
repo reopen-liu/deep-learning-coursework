@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+:root{--ink:#1e302e;--accent:#096b5e;--soft:#e0f2eb}
+body{margin:0;background:#f7f8f5;color:var(--ink);font:16px/1.7 system-ui,sans-serif}
+main{width:min(900px,94%);margin:auto;height:100dvh;display:flex;flex-direction:column}
+header,form,.options{display:flex;align-items:center;gap:12px}
+header{padding:20px 0;border-bottom:1px solid #dedfd9}
+header button{margin-left:auto}
+i{display:inline-block;background:var(--accent);width:10px;height:10px;border-radius:50%}
+small,footer,p{color:#5e706c}
+button,.upload{background:white;padding:9px 16px;border:1px solid #d9dfdc;border-radius:12px;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+button:hover,.upload:hover{border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.55;cursor:wait}
+section{flex:1;overflow:auto;padding:24px 2%}
+#intro{margin:12vh auto 2em;max-width:680px}
+span{color:var(--accent);font-size:14px;font-weight:600}
+h1{font-size:clamp(26px,5vw,42px);letter-spacing:-1px;margin:8px 0}
+.options{flex-wrap:wrap;gap:8px;margin:22px 0}
+article{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 20px;margin:16px 0;border-radius:18px;background:white;max-width:90%;width:fit-content}
+.user{margin-left:auto;background:var(--soft)}
+form{background:white;padding:12px;border:1px solid #d9dfdc;border-radius:20px;box-shadow:0 5px 20px #203a3210}
+form:focus-within{border-color:var(--accent)}
+textarea{background:none;resize:none;padding:4px;flex:1;min-width:0;border:none;font:inherit;outline:none}
+.primary,.primary:hover{background:var(--accent);color:white;white-space:nowrap}
+footer{text-align:center;padding:12px;font-size:13px}
+@media(max-width:540px){header{gap:7px}button,.upload{padding:8px}small{font-size:11px}#intro{margin-top:4vh}}
+:root{--accent:#5343a5;--soft:#efebff}
+#preview{background:white;border:1px dashed #bbb6d8;border-radius:20px;padding:18px;text-align:center}
+#picture{max-width:100%;max-height:38vh;vertical-align:middle}
+#preview p{margin:6px}
+#preview.drag{background:var(--soft)}
+h1{font-size:28px}
+.options{margin:14px 0}
+article{width:100%;max-width:none}

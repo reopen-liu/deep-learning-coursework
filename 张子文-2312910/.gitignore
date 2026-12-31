@@ -1,0 +1,8 @@
+models/
+.llama/
+*.gguf
+*.safetensors
+*.pth
+*.ckpt
+*.part
+*.log

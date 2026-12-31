@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ora · 双臂仿真智能体</title>
+<style>
+*{box-sizing:border-box}body{background:#0e151d;color:#e9f1fa;font:16px/1.6 system-ui;margin:0}
+main{max-width:1050px;margin:0 auto;padding:28px 4%}header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:24px}h1{margin:0;font-size:24px}
+small,p{color:#a1b3c9}strong,#status{color:#65e1bd}
+section{background:#121e2a;border:1px solid #273745;border-radius:18px;overflow:hidden}
+canvas{width:100%;display:block}.state{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding:12px;background:#182532}
+.state div+div{border-left:1px solid #324250}small{display:block;font:14px/1.8 monospace}
+form{margin:24px 0 10px}button,input{font:inherit;border-radius:10px;padding:10px 14px;border:1px solid #364859;color:inherit;background:#16232f}
+input{flex:1;min-width:200px}button{cursor:pointer}button:hover{border-color:#65e1bd}button:disabled{opacity:.45;cursor:default}
+#run{background:#65e1bd;color:#10241e;font-weight:600}#stop{color:#ffab95}
+#examples button{padding:5px 10px;font-size:14px}ol{padding-left:26px}li{padding:6px;border-bottom:1px solid #263544}
+@media(max-width:640px){input{flex:1 0 100%}small{font-size:11px}.state{font-size:13px}}
+</style>
+<main>
+<header><h1>Ora <strong> / </strong> 双臂仿真智能体</h1><strong>本地推理 · 未连接真机</strong></header>
+<section>
+<canvas id="motion" width="1200" height="304" aria-label="YAM 左右臂仿真轨迹"></canvas>
+<div class="state"><div id="left"></div><div id="right"></div></div>
+</section>
+<form class="row">
+<input id="task" aria-label="任务" required maxlength="160" value="左臂抬高，然后右夹爪闭合">
+<button id="run">运行仿真</button><button id="stop" type="button" disabled>暂停</button><button id="reset" type="button">复位全部</button>
+</form>
+<div id="examples" class="row"><button>抬高双臂</button><button>右臂放低，然后左夹爪闭合</button><button>双夹爪打开，双臂复位</button></div>
+<p>每步指定左或右，用逗号分隔。支持抬高、放低、复位和夹爪开合。坐标为各臂基座下的 XYZ 毫米值。</p>
+<strong id="status" role="status">等待任务</strong>
+<ol id="log"></ol>
+</main>
+<script src="yam.js"></script><script src="agent.js"></script><script src="ui.js"></script>
+</html>

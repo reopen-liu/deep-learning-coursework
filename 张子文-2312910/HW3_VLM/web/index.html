@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>读图问答 · Qwen</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><strong><i></i> 读图问答</strong><small>Qwen3-VL · 2B</small><button id="reset">重置</button></header>
+<section>
+<h1>选一张图片，问一个问题</h1>
+<div id="preview">
+<img id="picture" alt="所选图片预览" hidden>
+<p id="name">拖入图片，或选择本地文件</p>
+<input type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="choose">选择图片</button>
+<button id="example">试用示例图表</button>
+</div>
+<div class="options">
+<button>描述画面中的主要内容</button>
+<button>提取图中所有文字</button>
+<button>比较图中的数据</button>
+</div>
+<article aria-live="polite" hidden></article>
+</section>
+<form>
+<textarea rows="2" aria-label="关于图片的问题" placeholder="输入关于这张图片的问题" maxlength="1000" required></textarea>
+<button class="primary" disabled>提问 ↑</button>
+</form>
+<footer role="status">支持 JPG、PNG、WebP，最大 10 MB · 每次独立问答</footer>
+</main>
+<script src="vision.js"></script>
+</html>
